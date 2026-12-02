@@ -2,34 +2,10 @@
 <rss version="2.0">
   <channel>
     <title>FMP Opportunities: Creative and Digital Events</title>
-    <link>https://pop-eye.github.io/fmp-opportunities/events.html</link>
+    <link>https://example.github.io/fmp-opportunities/events.html</link>
     <description>Upcoming industry talks, festivals, screenings, workshops, and open calls for Future Media Production students.</description>
     <language>en-gb</language>
-    <lastBuildDate>Mon, 23 Nov 2026 18:53:12 +0000</lastBuildDate>
-    <item>
-      <title>BEYOND 2026</title>
-      <link>https://tickets.beyondconference.org/events/beyond/2043289</link>
-      <guid isPermaLink="false">4b2419e26d7473e4</guid>
-      <pubDate>Wed, 18 Nov 2026 18:59:48 +0000</pubDate>
-      <description>Organisation: BEYOND Conference
-Location: Lowry, M50 3AZ
-Type: event
-When: 2026-11-23T12:00:00+00:00
-
-Creative industry events from BEYOND Conference.</description>
-    </item>
-    <item>
-      <title>BEYOND Festival Events</title>
-      <link>https://tickets.beyondconference.org/events/beyond/2507970</link>
-      <guid isPermaLink="false">b762438b94456da1</guid>
-      <pubDate>Wed, 18 Nov 2026 18:59:48 +0000</pubDate>
-      <description>Organisation: BEYOND Conference
-Location: MediaCity Studios (Previously Hot House), M50 2NT
-Type: event
-When: 2026-11-23T15:00:00+00:00
-
-Creative industry events from BEYOND Conference.</description>
-    </item>
+    <lastBuildDate>Wed, 02 Dec 2026 08:57:00 +0000</lastBuildDate>
     <item>
       <title>Winter at Aviva Studios</title>
       <link>https://factoryinternational.org/whats-on/winter-at-aviva-studios/</link>
@@ -54,18 +30,6 @@ Type: event
 When: 2026-12-02
 
 RTS National Event Blue Planet III: Behind the Scenes Online Date 2 December 2026</description>
-    </item>
-    <item>
-      <title>Sam Lovegrove: Race Mechanic   Screening &amp; Q&amp;A</title>
-      <link>https://rts.org.uk/events/sam-lovegrove-race-mechanic-screening-qa</link>
-      <guid isPermaLink="false">1621ad71424c2a86</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Organisation: Royal Television Society
-Location: UK
-Type: event
-When: 2026-12-02
-
-Devon and Cornwall Sam Lovegrove: Race Mechanic   Screening &amp; Q&amp;A Royal William Yard, Melville Building Date 2 December 2026</description>
     </item>
     <item>
       <title>The Funding Landscape - What’s Happening in the East? | Part 2</title>
@@ -183,6 +147,19 @@ Cost: Free
 AN ARK Experience the moments that shape a life in the world's first Mixed Reality play. Starring Ian McKellen, Golda Rosheuvel, Arinzé Kene, Rosie Sheehy.</description>
     </item>
     <item>
+      <title>Einstein on the Beach</title>
+      <link>https://factoryinternational.org/whats-on/einstein-on-the-beach/</link>
+      <guid isPermaLink="false">4dd712ba7b8602d8</guid>
+      <pubDate>Sat, 12 Jun 2027 00:00:00 +0100</pubDate>
+      <description>Organisation: Factory International (Aviva Studios)
+Location: Manchester
+Type: event
+When: 2027-06-12
+Cost: Free
+
+Einstein on the Beach Experience the gravitational pull of this iconic opera in a new production directed by Improbable’s Phelim McDermott</description>
+    </item>
+    <item>
       <title>Factory International at 20</title>
       <link>https://factoryinternational.org/whats-on/factory-international-at-20/</link>
       <guid isPermaLink="false">29b37671e7c18e0d</guid>
@@ -288,16 +265,16 @@ Type: event
 North West Awards 2026</description>
     </item>
     <item>
-      <title>What's Funny About... 50 Years of Satire on TV</title>
-      <link>https://rts.org.uk/events/whats-funny-about-50-years-satire-tv</link>
-      <guid isPermaLink="false">0543bc1f48871511</guid>
-      <pubDate>Tue, 17 Nov 2026 20:45:28 +0000</pubDate>
+      <title>Sam Lovegrove: Race Mechanic   Screening &amp; Q&amp;A</title>
+      <link>https://rts.org.uk/events/sam-lovegrove-race-mechanic-screening-qa</link>
+      <guid isPermaLink="false">1621ad71424c2a86</guid>
+      <pubDate>Mon, 23 Nov 2026 18:53:12 +0000</pubDate>
       <description>Organisation: Royal Television Society
 Location: UK
 Type: event
 Disciplines: Broadcast and Producing
 
-What's Funny About... 50 Years of Satire on TV Five Decades of Satire with Four Comedy Legends.</description>
+Sam Lovegrove: Race Mechanic   Screening &amp; Q&amp;A RTS Devon &amp; Cornwall is delighted to invite you to a screening of Quest TV's new motoring series, Sam Lovegrove: Race Mechanic , produced by Newquay-based independent production company Beagle Media.</description>
     </item>
   </channel>
 </rss>

@@ -2,23 +2,10 @@
 <rss version="2.0">
   <channel>
     <title>FMP Opportunities: Placements and Internships</title>
-    <link>https://pop-eye.github.io/fmp-opportunities/placements.html</link>
+    <link>https://example.github.io/fmp-opportunities/placements.html</link>
     <description>Sandwich year placements, graduate schemes, and short term creative media internships for Future Media Production students.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 18 Nov 2026 20:26:28 +0000</lastBuildDate>
-    <item>
-      <title>Emerging creative</title>
-      <link>https://opportunities.creativeaccess.org.uk/job/emerging-creative-48279</link>
-      <guid isPermaLink="false">3f57554f0035c00d</guid>
-      <pubDate>Tue, 17 Nov 2026 20:44:35 +0000</pubDate>
-      <description>Organisation: Walk the Plank
-Location: Cobden St, Salford M6 6WF, UK (Remote)
-Type: short term placement (weeks to months)
-Pay: paid
-Closing date: 2026-11-26
-
-Cobden St, Salford M6 6WF, UK £29,215 per year</description>
-    </item>
+    <lastBuildDate>Wed, 02 Dec 2026 08:55:11 +0000</lastBuildDate>
     <item>
       <title>Creative Production Intern</title>
       <link>https://jobs.ea.com/en_US/careers/JobDetail/Creative-Production-Intern/216644</link>
@@ -32,46 +19,42 @@ Disciplines: Product &amp; Publishing, England
 EA Guildford (Electronic Arts) — Manchester, United Kingdom · Product &amp; Publishing</description>
     </item>
     <item>
-      <title>Distribution and marketing internship</title>
-      <link>https://opportunities.creativeaccess.org.uk/job/distribution-and-marketing-internship-47727</link>
-      <guid isPermaLink="false">d6ebe2847085fb39</guid>
-      <pubDate>Tue, 17 Nov 2026 20:44:35 +0000</pubDate>
-      <description>Organisation: Animate Projects
-Location: remote (Remote)
+      <title>Technical trainee</title>
+      <link>https://opportunities.creativeaccess.org.uk/job/technical-trainee-47506</link>
+      <guid isPermaLink="false">21b6109d109c694e</guid>
+      <pubDate>Wed, 02 Dec 2026 08:55:11 +0000</pubDate>
+      <description>Organisation: ITV
+Location: London, UK (Remote)
 Type: short term placement (weeks to months)
-Disciplines: Social Media and Marketing
-Pay: paid
-Closing date: 2026-11-23
+Closing date: 2026-12-18
 
-remote £14.10 per hour</description>
+London, UK</description>
     </item>
     <item>
-      <title>Social media &amp; content creation trainee</title>
-      <link>https://opportunities.creativeaccess.org.uk/job/social-media-content-creation-trainee-47639</link>
-      <guid isPermaLink="false">0f40ff29e0710169</guid>
-      <pubDate>Tue, 17 Nov 2026 20:44:35 +0000</pubDate>
+      <title>United Agents Internship Programme</title>
+      <link>https://opportunities.creativeaccess.org.uk/job/united-agents-internship-programme-49120</link>
+      <guid isPermaLink="false">1fb10156edf18c4b</guid>
+      <pubDate>Wed, 02 Dec 2026 08:55:11 +0000</pubDate>
+      <description>Organisation: United Agents
+Location: London W1F 0LE, UK
+Type: short term placement (weeks to months)
+Pay: paid
+Closing date: 2026-12-07
+
+London W1F 0LE, UK £15.45 per hour</description>
+    </item>
+    <item>
+      <title>Running wardrobe production placement (Stage Door 11 programme)</title>
+      <link>https://opportunities.creativeaccess.org.uk/job/running-wardrobe-production-placement-stage-door-11-programme-49095</link>
+      <guid isPermaLink="false">307eaa6e9a815256</guid>
+      <pubDate>Wed, 02 Dec 2026 08:55:11 +0000</pubDate>
       <description>Organisation: Good Chance
 Location: London, UK
 Type: short term placement (weeks to months)
-Disciplines: Social Media and Marketing
 Pay: paid
-Closing date: 2026-11-23
+Closing date: 2026-12-14
 
-London, UK £14.80 per hour</description>
-    </item>
-    <item>
-      <title>Trainee researcher</title>
-      <link>https://opportunities.creativeaccess.org.uk/job/trainee-researcher-48584</link>
-      <guid isPermaLink="false">19d7b4889a4d4835</guid>
-      <pubDate>Tue, 17 Nov 2026 20:44:35 +0000</pubDate>
-      <description>Organisation: BBC Studios
-Location: Bristol, UK
-Type: short term placement (weeks to months)
-Disciplines: Broadcast and Producing
-Pay: paid
-Closing date: 2026-12-01
-
-Bristol, UK £20,441 per year</description>
+London, UK £15.45 per hour</description>
     </item>
   </channel>
 </rss>
