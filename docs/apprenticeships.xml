@@ -5,7 +5,7 @@
     <link>https://example.github.io/fmp-opportunities/apprenticeships.html</link>
     <description>Creative and digital apprenticeships for Future Media Production students.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 02 Dec 2026 08:55:35 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 22:42:50 +0000</lastBuildDate>
     <item>
       <title>The i Paper Apprentice Talent Scheme</title>
       <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000060279</link>
@@ -109,6 +109,21 @@ Apprenticeship level: 4
 Closing date: 2027-02-01
 
 Artificial intelligence (AI) and automation practitioner (level 4) This is an opportunity to join the business in a hands-on Sales &amp; Marketing role, while completing a Level 4 AI Specialist programme. You’ll build on your existing marketing skills while learning how to use AI, automation, data and digital tools to improve campaigns, customer experiences and business processes.</description>
+    </item>
+    <item>
+      <title>AI and Creative Technology Developer Apprentice - Pfizer</title>
+      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000066745</link>
+      <guid isPermaLink="false">aa8d279f460032c8</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: Cogent Ssc Limited
+Location: Pfizer Ltd, Walton Oaks, Dorking Road, Tadworth, Surrey, KT20 7NS
+Type: apprenticeship
+Disciplines: Games and Interactive
+Pay: paid
+Apprenticeship level: 4
+Closing date: 2027-03-26
+
+Software developer (level 4) Join a pod of four apprentices building real software with AI tools at Pfizer. Train as a Software Developer apprentice and learn to design, code, test and ship apps, bots and creative tech alongside experienced engineers. Curious, AI literate and love making things? This is for you.</description>
     </item>
     <item>
       <title>ICT Service Desk Apprentice</title>
@@ -471,21 +486,6 @@ Closing date: 2026-12-10
 Information communications technician (level 3) Your main responsibilities will be IT support, providing first-line support, logging and prioritising tickets, troubleshooting routine issues and escalating when needed and helping with staff onboarding and offboarding.</description>
     </item>
     <item>
-      <title>Digital Content Designer Apprentice</title>
-      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000063772</link>
-      <guid isPermaLink="false">4ab4a6151bf8b6f7</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Organisation: VELOCITY 1ST LIMITED
-Location: Unit 9, Courtyard 31, Pontefract Road, Normanton, WF6 1JU
-Type: apprenticeship
-Disciplines: Video and Film, Social Media and Marketing
-Pay: paid
-Apprenticeship level: 3
-Closing date: 2026-12-11
-
-Content creator (level 3) Join Velocity Academy as a Digital Content Designer Apprentice and help create engaging online courses and video content using AI-powered tools. Gain hands-on experience with industry-leading software, earn a recognised apprenticeship qualification, and build a career in digital learning while working fully remotely.</description>
-    </item>
-    <item>
       <title>IT Support Apprentice</title>
       <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000064900</link>
       <guid isPermaLink="false">006d8f089c67beb1</guid>
@@ -532,21 +532,6 @@ Information communications technician (level 3) Based onsite at ARK Datacentres 
     </item>
     <item>
       <title>IT Apprenticeship</title>
-      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000063093</link>
-      <guid isPermaLink="false">ef59888ebafe3bb8</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Organisation: THE GOOD SHEPHERD TRUST
-Location: Academies Office Larch Avenue, Guildford, Surrey, GU1 1JY
-Type: apprenticeship
-Disciplines: Social Media and Marketing
-Pay: paid
-Apprenticeship level: 3
-Closing date: 2026-12-14
-
-Information communications technician (level 3) This is an exciting opportunity to begin your career in IT within a supportive educational environment. Working alongside experienced IT professionals, you will gain hands-on experience, develop valuable technical skills and work towards a recognised IT qualification, while making a real difference to staff and pupils across the Trust.</description>
-    </item>
-    <item>
-      <title>IT Apprenticeship</title>
       <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000065630</link>
       <guid isPermaLink="false">d4f7921530132261</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
@@ -559,6 +544,21 @@ Apprenticeship level: 3
 Closing date: 2026-12-14
 
 Information communications technician (level 3) Katharine House Hospice is looking for an IT Apprentice to join their team and develop their skills within a rewarding organisation that makes a real difference to people's lives.You’ll develop your technical knowledge and gain valuable hands-on experience.</description>
+    </item>
+    <item>
+      <title>IT Apprenticeship</title>
+      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000063093</link>
+      <guid isPermaLink="false">ef59888ebafe3bb8</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: THE GOOD SHEPHERD TRUST
+Location: Academies Office Larch Avenue, Guildford, Surrey, GU1 1JY
+Type: apprenticeship
+Disciplines: Social Media and Marketing
+Pay: paid
+Apprenticeship level: 3
+Closing date: 2026-12-14
+
+Information communications technician (level 3) This is an exciting opportunity to begin your career in IT within a supportive educational environment. Working alongside experienced IT professionals, you will gain hands-on experience, develop valuable technical skills and work towards a recognised IT qualification, while making a real difference to staff and pupils across the Trust.</description>
     </item>
     <item>
       <title>IT Helpdesk Apprentice</title>
@@ -664,21 +664,6 @@ Apprenticeship level: 3
 Closing date: 2026-12-16
 
 Information communications technician (level 3) Are looking to kick-start your career in IT? In this role you will be supporting the business strategically and operationally As a key member of the team, you will be dedicated to ensuring the long-term success of the business in collaboration with the management.</description>
-    </item>
-    <item>
-      <title>IT Support Technician Apprentice</title>
-      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000064308</link>
-      <guid isPermaLink="false">8592f11a328560d1</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Organisation: VOKTIS LTD
-Location: Suite 101, Earl Business Centre, Dowry Street, Oldham, OL8 2PF
-Type: apprenticeship
-Disciplines: Social Media and Marketing
-Pay: paid
-Apprenticeship level: 3
-Closing date: 2026-12-16
-
-Information communications technician (level 3) Have you recently left school or college and are looking to kick-start your career in IT? In this role you will be supporting the business strategically and operationally As a key member of the team, you will be dedicated to ensuring the long-term success of the business in collaboration with the management.</description>
     </item>
     <item>
       <title>Apprentice EUC Technical Support Engineer</title>
@@ -801,6 +786,21 @@ Closing date: 2026-12-22
 Information communications technician (level 3) This is an exciting opportunity for a person wishing to work towards becoming a qualified ICT Technician on a site with a state of the art ICT infrastructure. You will learn to provide 1st Line hardware and software support, call logging services, asset management, general ICT administration (under supervision), and other ICT services.</description>
     </item>
     <item>
+      <title>Content Creator Apprentice</title>
+      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000065534</link>
+      <guid isPermaLink="false">8602dc7be9d7e53b</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: MONEY TRADERS (NS) LIMITED
+Location: 22-26 DICKSON ROAD, BLACKPOOL, FY1 2AE
+Type: apprenticeship
+Disciplines: Social Media and Marketing
+Pay: paid
+Apprenticeship level: 3
+Closing date: 2026-12-23
+
+Content creator (level 3) This apprenticeship is for someone who wants to build a career in digital marketing. You'll learn on the job while studying towards your Level 3 qualification. To begin with you'll support existing work and learn how we do things. As your skills and confidence grow, you'll take on your own projects.</description>
+    </item>
+    <item>
       <title>Information Communications Technician Apprentice - Junior Support Engineer</title>
       <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000062367</link>
       <guid isPermaLink="false">3c1af2eb27608759</guid>
@@ -906,21 +906,6 @@ Closing date: 2026-12-30
 Creative industries production technician (level 3) The apprentice will complete a Level 3 Creative Industries Production Technician Apprenticeship, gaining hands-on skills in sound, lighting, and AV technology while working alongside experienced professionals.</description>
     </item>
     <item>
-      <title>ICT Apprentice</title>
-      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000060407</link>
-      <guid isPermaLink="false">700d8668fc500546</guid>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 +0100</pubDate>
-      <description>Organisation: 900 COMMUNICATIONS  LTD
-Location: WHITE ROSE WAY, DONCASTER, DN4 5JH
-Type: apprenticeship
-Disciplines: Social Media and Marketing
-Pay: paid
-Apprenticeship level: 3
-Closing date: 2026-12-30
-
-Information communications technician (level 3) The IT Helpdesk Support Advisor is responsible for providing first and second-line technical support to internal users.The role involves supporting Microsoft 365 cloud services, end-user devices, business applications, and IT infrastructure, ensuring users remain productive with minimal disruption.</description>
-    </item>
-    <item>
       <title>IT Support Apprentice</title>
       <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000065350</link>
       <guid isPermaLink="false">52b577617614211a</guid>
@@ -934,6 +919,21 @@ Apprenticeship level: 3
 Closing date: 2026-12-30
 
 Information communications technician (level 3) The IT Helpdesk Support Advisor is responsible for providing first and second-line technical support to internal users.The role involves supporting Microsoft 365 cloud services, end-user devices, business applications, and IT infrastructure, ensuring users remain productive with minimal disruption.</description>
+    </item>
+    <item>
+      <title>IT Technician Apprentice</title>
+      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000066881</link>
+      <guid isPermaLink="false">5cc89639a97161f2</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: CONCERO UK LIMITED
+Location: Noke Drive, Redhill, RH1 4AD
+Type: apprenticeship
+Disciplines: Social Media and Marketing
+Pay: paid
+Apprenticeship level: 3
+Closing date: 2026-12-30
+
+Information communications technician (level 3) You will be providing broad 1st line technical problem solving/network management as well as building strong relationships based upon honesty, trust and respect with the school leadership and teaching/support staff and ensuring contractual compliance against KPI's and Service Level Agreements (SLA).</description>
     </item>
     <item>
       <title>IT Apprentice</title>
@@ -979,6 +979,21 @@ Apprenticeship level: 3
 Closing date: 2026-12-31
 
 IT solutions technician (level 3) We’re seeking an enthusiastic and motivated IT Solutions Apprentice to join our Digital Team. This role is a fantastic opportunity to gain hands-on experience in IT support, network management, and audio/visual services while working towards a recognised qualification.</description>
+    </item>
+    <item>
+      <title>Level 3 ICT Apprenticeship</title>
+      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000066793</link>
+      <guid isPermaLink="false">706d7978b6b55508</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: Bowker IT
+Location: Whitegate, White Lund, Morecambe, Lancs, LA3 3BS
+Type: apprenticeship
+Disciplines: Social Media and Marketing
+Pay: paid
+Apprenticeship level: 3
+Closing date: 2026-12-31
+
+Information communications technician (level 3) As an apprentice, you’ll work at a company and get hands-on experience. You’ll gain new skills and work alongside experienced staff.</description>
     </item>
     <item>
       <title>IT Apprentice</title>
@@ -1039,6 +1054,21 @@ Apprenticeship level: 3
 Closing date: 2027-01-04
 
 Information communications technician (level 3) Isuria is hiring an enthusiastic and motivated IT Apprentice! You’ll work alongside the experienced IT team at Isuria, gaining exposure to a wide range of technologies, systems, and day-to-day IT operations.</description>
+    </item>
+    <item>
+      <title>IT Apprenticeship</title>
+      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000066750</link>
+      <guid isPermaLink="false">d38e26141e1831e4</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: THE GOOD SHEPHERD TRUST
+Location: Academies Office Larch Avenue, Guildford, Surrey, GU1 1JY
+Type: apprenticeship
+Disciplines: Social Media and Marketing
+Pay: paid
+Apprenticeship level: 3
+Closing date: 2027-01-04
+
+Information communications technician (level 3) This is an exciting opportunity to begin your career in IT within a supportive educational environment. Working alongside experienced IT professionals, you will gain hands-on experience, develop valuable technical skills and work towards a recognised IT qualification, while making a real difference.</description>
     </item>
     <item>
       <title>ICT Apprentice</title>

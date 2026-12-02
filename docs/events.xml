@@ -5,7 +5,7 @@
     <link>https://example.github.io/fmp-opportunities/events.html</link>
     <description>Upcoming industry talks, festivals, screenings, workshops, and open calls for Future Media Production students.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 02 Dec 2026 08:57:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 22:43:41 +0000</lastBuildDate>
     <item>
       <title>Winter at Aviva Studios</title>
       <link>https://factoryinternational.org/whats-on/winter-at-aviva-studios/</link>
@@ -32,16 +32,16 @@ When: 2026-12-02
 RTS National Event Blue Planet III: Behind the Scenes Online Date 2 December 2026</description>
     </item>
     <item>
-      <title>The Funding Landscape - What’s Happening in the East? | Part 2</title>
-      <link>https://rts.org.uk/events/funding-landscape-what-s-happening-east-part-2</link>
-      <guid isPermaLink="false">88c1702aa604d802</guid>
+      <title>Sam Lovegrove: Race Mechanic   Screening &amp; Q&amp;A</title>
+      <link>https://rts.org.uk/events/sam-lovegrove-race-mechanic-screening-qa</link>
+      <guid isPermaLink="false">1621ad71424c2a86</guid>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <description>Organisation: Royal Television Society
 Location: UK
 Type: event
 When: 2026-12-02
 
-East The Funding Landscape - What’s Happening in the East? | Part 2 Norwich Date 2 December 2026</description>
+Devon and Cornwall Sam Lovegrove: Race Mechanic   Screening &amp; Q&amp;A Royal William Yard, Melville Building Date 2 December 2026</description>
     </item>
     <item>
       <title>Avid User Group Cymru 2026</title>
@@ -160,30 +160,6 @@ Cost: Free
 Einstein on the Beach Experience the gravitational pull of this iconic opera in a new production directed by Improbable’s Phelim McDermott</description>
     </item>
     <item>
-      <title>Factory International at 20</title>
-      <link>https://factoryinternational.org/whats-on/factory-international-at-20/</link>
-      <guid isPermaLink="false">29b37671e7c18e0d</guid>
-      <pubDate>Fri, 31 Dec 2027 00:00:00 +0000</pubDate>
-      <description>Organisation: Factory International (Aviva Studios)
-Location: Manchester
-Type: event
-When: 2027-12-31
-Cost: Free
-
-Factory International at 20 Our 2027 season celebrates 20 years of era-defining new work with nine UK and world premieres</description>
-    </item>
-    <item>
-      <title>A New Media Act? What's next for UK media policy?</title>
-      <link>https://rts.org.uk/events/new-media-act-whats-next-uk-media-policy</link>
-      <guid isPermaLink="false">a6b8936a301a1903</guid>
-      <pubDate>Tue, 17 Nov 2026 20:45:28 +0000</pubDate>
-      <description>Organisation: Royal Television Society
-Location: UK
-Type: event
-
-A New Media Act? What's next for UK media policy? Image</description>
-    </item>
-    <item>
       <title>Anatomy of a Hit: Rivals</title>
       <link>https://rts.org.uk/events/anatomy-hit-rivals</link>
       <guid isPermaLink="false">8aa95d40207e65a5</guid>
@@ -254,27 +230,15 @@ Type: event
 Nation &amp; Regions Events Events and awards from the RTS’ 14 regional and national groups around the UK and Ireland Off</description>
     </item>
     <item>
-      <title>North West Awards 2026</title>
-      <link>https://rts.org.uk/events/north-west-awards-2026</link>
-      <guid isPermaLink="false">63b1cfc908bc5013</guid>
-      <pubDate>Wed, 18 Nov 2026 18:59:48 +0000</pubDate>
-      <description>Organisation: Royal Television Society
-Location: North West
-Type: event
-
-North West Awards 2026</description>
-    </item>
-    <item>
-      <title>Sam Lovegrove: Race Mechanic   Screening &amp; Q&amp;A</title>
-      <link>https://rts.org.uk/events/sam-lovegrove-race-mechanic-screening-qa</link>
-      <guid isPermaLink="false">1621ad71424c2a86</guid>
-      <pubDate>Mon, 23 Nov 2026 18:53:12 +0000</pubDate>
+      <title>The Funding Landscape - What’s Happening in the East? | Part 2</title>
+      <link>https://rts.org.uk/events/funding-landscape-what-s-happening-east-part-2</link>
+      <guid isPermaLink="false">88c1702aa604d802</guid>
+      <pubDate>Tue, 17 Nov 2026 20:45:28 +0000</pubDate>
       <description>Organisation: Royal Television Society
 Location: UK
 Type: event
-Disciplines: Broadcast and Producing
 
-Sam Lovegrove: Race Mechanic   Screening &amp; Q&amp;A RTS Devon &amp; Cornwall is delighted to invite you to a screening of Quest TV's new motoring series, Sam Lovegrove: Race Mechanic , produced by Newquay-based independent production company Beagle Media.</description>
+The Funding Landscape - What’s Happening in the East? | Part 2</description>
     </item>
   </channel>
 </rss>
