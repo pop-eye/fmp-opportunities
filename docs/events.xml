@@ -2,10 +2,10 @@
 <rss version="2.0">
   <channel>
     <title>FMP Opportunities: Creative and Digital Events</title>
-    <link>https://example.github.io/fmp-opportunities/events.html</link>
+    <link>https://pop-eye.github.io/fmp-opportunities/events.html</link>
     <description>Upcoming industry talks, festivals, screenings, workshops, and open calls for Future Media Production students.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 02 Dec 2026 22:43:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 23:32:21 +0000</lastBuildDate>
     <item>
       <title>Winter at Aviva Studios</title>
       <link>https://factoryinternational.org/whats-on/winter-at-aviva-studios/</link>
@@ -20,53 +20,16 @@ Cost: Free
 Winter at Aviva Studios Celebrate the festive season at Aviva Studios with immersive art, craft workshops and David Bowie-themed fun</description>
     </item>
     <item>
-      <title>Blue Planet III: Behind the Scenes</title>
-      <link>https://rts.org.uk/events/blue-planet-iii-behind-scenes</link>
-      <guid isPermaLink="false">7fd73c69b14144dd</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Organisation: Royal Television Society
-Location: Online (Remote)
-Type: event
-When: 2026-12-02
-
-RTS National Event Blue Planet III: Behind the Scenes Online Date 2 December 2026</description>
-    </item>
-    <item>
-      <title>Sam Lovegrove: Race Mechanic   Screening &amp; Q&amp;A</title>
-      <link>https://rts.org.uk/events/sam-lovegrove-race-mechanic-screening-qa</link>
-      <guid isPermaLink="false">1621ad71424c2a86</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <title>2026 Review of the Year Quiz &amp; Christmas Social</title>
+      <link>https://rts.org.uk/events/2026-review-year-quiz-christmas-social</link>
+      <guid isPermaLink="false">5351c180f3667608</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <description>Organisation: Royal Television Society
 Location: UK
 Type: event
-When: 2026-12-02
+When: 2026-12-08
 
-Devon and Cornwall Sam Lovegrove: Race Mechanic   Screening &amp; Q&amp;A Royal William Yard, Melville Building Date 2 December 2026</description>
-    </item>
-    <item>
-      <title>Avid User Group Cymru 2026</title>
-      <link>https://rts.org.uk/events/avid-user-group-cymru-2026</link>
-      <guid isPermaLink="false">7fb7a2b0d35cb511</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Organisation: Royal Television Society
-Location: UK
-Type: event
-When: 2026-12-03
-
-Cymru / Wales Avid User Group Cymru 2026 Cardiff Date 3 December 2026</description>
-    </item>
-    <item>
-      <title>Onwards and Sideways | Exclusive Screening and Q&amp;A with producer Hilary Bevan Jones</title>
-      <link>https://rts.org.uk/events/onwards-and-sideways-exclusive-screening-and-qa-producer-hilary-bevan-jones</link>
-      <guid isPermaLink="false">ecc0137cb518bb49</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Organisation: Royal Television Society
-Location: UK
-Type: event
-Disciplines: Broadcast and Producing
-When: 2026-12-04
-
-East Onwards and Sideways | Exclusive Screening and Q&amp;A with producer Hilary Bevan Jones Date 4 December 2026</description>
+North East and the Borders 2026 Review of the Year Quiz &amp; Christmas Social Newcastle Upon Tyne Date 8 December 2026</description>
     </item>
     <item>
       <title>David Bowie: You're Not Alone</title>
@@ -93,6 +56,55 @@ When: 2026-12-08
 Cost: Free
 
 Prehistoric Planet: Discovering Dinosaurs Stand face-to-face with the greatest dinosaurs in history on a colossal adventure through time</description>
+    </item>
+    <item>
+      <title>Cwis Nadolig RTS Cymru Wales 2026</title>
+      <link>https://rts.org.uk/events/cwis-nadolig-rts-cymru-wales-2026</link>
+      <guid isPermaLink="false">c07a3649deff49b2</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: Royal Television Society
+Location: UK
+Type: event
+When: 2026-12-09
+
+Cymru / Wales Cwis Nadolig RTS Cymru Wales 2026 Cardiff Date 9 December 2026</description>
+    </item>
+    <item>
+      <title>The Other Bennet Sister Christmas Special: Screening &amp; Q&amp;A</title>
+      <link>https://rts.org.uk/events/other-bennet-sister-christmas-special-screening-qa</link>
+      <guid isPermaLink="false">4addc5bb1f73ac60</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: Royal Television Society
+Location: London
+Type: event
+When: 2026-12-14
+
+RTS National Event The Other Bennet Sister Christmas Special: Screening &amp; Q&amp;A London Date 14 December 2026</description>
+    </item>
+    <item>
+      <title>RTS London Christmas TV Quiz</title>
+      <link>https://rts.org.uk/events/rts-london-christmas-tv-quiz</link>
+      <guid isPermaLink="false">e85972a56b9b254b</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: Royal Television Society
+Location: London
+Type: event
+Disciplines: Broadcast and Producing
+When: 2026-12-15
+
+London RTS London Christmas TV Quiz London Date 15 December 2026</description>
+    </item>
+    <item>
+      <title>RTS Cymru Wales: The Other Bennet Sister Christmas Special Screening</title>
+      <link>https://rts.org.uk/events/rts-cymru-wales-other-bennet-sister-christmas-special-screening</link>
+      <guid isPermaLink="false">afa6f84d0cc74872</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: Royal Television Society
+Location: UK
+Type: event
+When: 2026-12-17
+
+Cymru / Wales RTS Cymru Wales: The Other Bennet Sister Christmas Special Screening Cardiff Date 17 December 2026</description>
     </item>
     <item>
       <title>Pitching Skills Workshop with Jon Torrens</title>
@@ -169,18 +181,6 @@ Location: UK
 Type: event
 
 Anatomy of a Hit: Rivals Image</description>
-    </item>
-    <item>
-      <title>Cambridge Film People: From Concept to Screen</title>
-      <link>https://rts.org.uk/events/cambridge-film-people-concept-screen</link>
-      <guid isPermaLink="false">8aa27f388ee91e7f</guid>
-      <pubDate>Tue, 17 Nov 2026 20:45:28 +0000</pubDate>
-      <description>Organisation: Royal Television Society
-Location: UK
-Type: event
-Disciplines: Video and Film
-
-Cambridge Film People: From Concept to Screen Cambridge Film People: From Concept to Screen returns in November 2026 and we cannot wait to welcome you back!</description>
     </item>
     <item>
       <title>Classical music at Aviva Studios</title>

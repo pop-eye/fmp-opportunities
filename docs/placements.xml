@@ -2,10 +2,10 @@
 <rss version="2.0">
   <channel>
     <title>FMP Opportunities: Placements and Internships</title>
-    <link>https://example.github.io/fmp-opportunities/placements.html</link>
+    <link>https://pop-eye.github.io/fmp-opportunities/placements.html</link>
     <description>Sandwich year placements, graduate schemes, and short term creative media internships for Future Media Production students.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 02 Dec 2026 22:42:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 23:30:52 +0000</lastBuildDate>
     <item>
       <title>Technical trainee</title>
       <link>https://opportunities.creativeaccess.org.uk/job/technical-trainee-47506</link>
@@ -19,17 +19,18 @@ Closing date: 2026-12-18
 London, UK</description>
     </item>
     <item>
-      <title>United Agents Internship Programme</title>
-      <link>https://opportunities.creativeaccess.org.uk/job/united-agents-internship-programme-49120</link>
-      <guid isPermaLink="false">1fb10156edf18c4b</guid>
-      <pubDate>Wed, 02 Dec 2026 08:55:11 +0000</pubDate>
-      <description>Organisation: United Agents
-Location: London W1F 0LE, UK
+      <title>Marketing operations assistant</title>
+      <link>https://opportunities.creativeaccess.org.uk/job/marketing-operations-assistant-49294</link>
+      <guid isPermaLink="false">45dab908ee2fabf1</guid>
+      <pubDate>Tue, 08 Dec 2026 23:30:52 +0000</pubDate>
+      <description>Organisation: Fane
+Location: London, UK (Remote)
 Type: short term placement (weeks to months)
+Disciplines: Social Media and Marketing
 Pay: paid
-Closing date: 2026-12-07
+Closing date: 2027-01-03
 
-London W1F 0LE, UK £15.45 per hour</description>
+London, UK £28,000 per year</description>
     </item>
     <item>
       <title>Running wardrobe production placement (Stage Door 11 programme)</title>
@@ -43,6 +44,18 @@ Pay: paid
 Closing date: 2026-12-14
 
 London, UK £15.45 per hour</description>
+    </item>
+    <item>
+      <title>Game Developer (12-month placement)</title>
+      <link>https://jobs.feralinteractive.com/#game_dev_placement</link>
+      <guid isPermaLink="false">d17bd31892a04c28</guid>
+      <pubDate>Tue, 08 Dec 2026 23:30:52 +0000</pubDate>
+      <description>Organisation: Feral Interactive
+Location: London
+Type: short term placement (weeks to months)
+Disciplines: Engineering, England, Games and Interactive
+
+Feral Interactive — London · Engineering</description>
     </item>
   </channel>
 </rss>

@@ -2,24 +2,10 @@
 <rss version="2.0">
   <channel>
     <title>FMP Opportunities: Apprenticeships</title>
-    <link>https://example.github.io/fmp-opportunities/apprenticeships.html</link>
+    <link>https://pop-eye.github.io/fmp-opportunities/apprenticeships.html</link>
     <description>Creative and digital apprenticeships for Future Media Production students.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 02 Dec 2026 22:42:50 +0000</lastBuildDate>
-    <item>
-      <title>The i Paper Apprentice Talent Scheme</title>
-      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000060279</link>
-      <guid isPermaLink="false">16a73267f645d318</guid>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 +0100</pubDate>
-      <description>Organisation: The i Paper
-Location: Northcliffe House, 9 Derry Street, London, W8 5HY
-Type: apprenticeship
-Pay: paid
-Apprenticeship level: 5
-Closing date: 2026-12-07
-
-Junior journalist (level 5) A two-year paid journalism apprenticeship combining newsroom experience at The i Paper with PA Media Academy training and a Level 5 Journalism Apprenticeship qualification.</description>
-    </item>
+    <lastBuildDate>Tue, 08 Dec 2026 23:31:17 +0000</lastBuildDate>
     <item>
       <title>Digital Content Designer Apprentice</title>
       <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000064910</link>
@@ -126,6 +112,21 @@ Closing date: 2027-03-26
 Software developer (level 4) Join a pod of four apprentices building real software with AI tools at Pfizer. Train as a Software Developer apprentice and learn to design, code, test and ship apps, bots and creative tech alongside experienced engineers. Curious, AI literate and love making things? This is for you.</description>
     </item>
     <item>
+      <title>Customer Support Executive Apprentice</title>
+      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000066944</link>
+      <guid isPermaLink="false">cc7916adc5d1f457</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: RANDSTAD GROUP UK
+Location: 49 Peter Street, Manchester, M2 3NG
+Type: apprenticeship
+Disciplines: Social Media and Marketing
+Pay: paid
+Apprenticeship level: 3
+Closing date: 2026-12-10
+
+Information communications technician (level 3) Join fast-growing business intelligence platform in Central Manchester as a Customer Support Executive Apprentice! Ideal for someone with customer-facing experience, you’ll handle customer tickets and calls, investigate data and technical queries, and receive full training to build your technical skills.</description>
+    </item>
+    <item>
       <title>ICT Service Desk Apprentice</title>
       <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000065086</link>
       <guid isPermaLink="false">e91f11c0b9aef4d1</guid>
@@ -201,199 +202,19 @@ Closing date: 2026-12-30
 Content creator (level 3) You'll start by mastering the basics: getting things right, delivering great work and understanding our clients. As you prove yourself, you'll progress to running demos, advising clients, developing marketing ideas and eventually managing client relationships yourself. The goal? To develop you into a confident, creative Growth Manager.</description>
     </item>
     <item>
-      <title>Apprentice ICTS Support Engineer</title>
-      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000058606</link>
-      <guid isPermaLink="false">d19b8f5f856df163</guid>
-      <pubDate>Mon, 12 Oct 2026 00:00:00 +0100</pubDate>
-      <description>Organisation: WILLIAM HARE LIMITED
-Location: Brandlesholme House, Brandlesholme Road, Bury, Lancashire, BL8 1JJ
+      <title>ICT Apprentice</title>
+      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000067162</link>
+      <guid isPermaLink="false">2f844efa43a4c118</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: KAINUU LTD
+Location: Stockport, Manchester, SK11 1AA
 Type: apprenticeship
 Disciplines: Social Media and Marketing
 Pay: paid
 Apprenticeship level: 3
-Closing date: 2026-12-31
+Closing date: 2027-01-04
 
-Information communications technician (level 3) As an Apprentice ICTS Support Engineer, you will provide 1st Line IT Support, answer calls, diagnose hardware and software faults, log customer queries, escalate complex issues to Engineers, assist with hardware builds, install and deploy hardware and software, and support unified communications deployment.</description>
-    </item>
-    <item>
-      <title>ICT Support Technician Apprentice</title>
-      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000064247</link>
-      <guid isPermaLink="false">ae4e34e19034ad98</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Organisation: PHOENIX PRINTING PLATES LTD
-Location: FELSTEAD HOUSE, FELSTEAD ROAD, BRISTOL, BS10 5SQ
-Type: apprenticeship
-Disciplines: Social Media and Marketing
-Pay: paid
-Apprenticeship level: 3
-Closing date: 2026-12-02
-
-Information communications technician (level 3) You will work within Phoenix Printing Plates Ltd providing first-line ICT support while developing your knowledge, skills and behaviours. You will support users, maintain systems, assist with digital workflows, and gain an understanding of the printing industry as you learn more about the business.</description>
-    </item>
-    <item>
-      <title>IT Support Technician Apprentice</title>
-      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000062551</link>
-      <guid isPermaLink="false">f9260fee030f8356</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Organisation: The Halo Trust
-Location: Flat A, 160 Buckingham Palace Road, London, SW1W 9TR
-Type: apprenticeship
-Disciplines: Social Media and Marketing
-Pay: paid
-Apprenticeship level: 3
-Closing date: 2026-12-02
-
-Information communications technician (level 3) The IT Support Technician Apprentice will work as part of HALO’s ICT team, providing first and second-line technical support to staff across the UK and more than 30 overseas programmes. Based at HALO’s London office, you will help maintain and support Microsoft 365 services, user devices, and ICT systems.</description>
-    </item>
-    <item>
-      <title>Content Creator Apprentice</title>
-      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000062408</link>
-      <guid isPermaLink="false">23b135280d7544d4</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Organisation: CHAPEL HOUSE MOTOR CO LTD
-Location: 276 Wallgate, Wigan, WN3 4DS
-Type: apprenticeship
-Disciplines: Social Media and Marketing
-Pay: paid
-Apprenticeship level: 3
-Closing date: 2026-12-03
-
-Content creator (level 3) Chapelhouse is looking for a creative and enthusiastic Content Creator Apprentice to join their team. This is an exciting opportunity for someone passionate about social media, digital marketing and content creation to develop their skills within a professional environment.</description>
-    </item>
-    <item>
-      <title>IT Apprentice</title>
-      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000062811</link>
-      <guid isPermaLink="false">c611e51d2d20faa0</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Organisation: CHS NETWORKS LTD
-Location: Unit 7, Hornet Business Estate, Quarry Hill Road, Borough Green, Sevenoaks, TN15 8QW
-Type: apprenticeship
-Disciplines: Social Media and Marketing
-Pay: paid
-Apprenticeship level: 3
-Closing date: 2026-12-03
-
-Information communications technician (level 3) CHS Networks are looking for a motivated and enthusiastic IT Support Apprentice to join their growing team. This is an exciting opportunity to build a career in IT while gaining hands-on experience and working towards a Level 3 Azure Cloud Support Specialist Apprenticeship.</description>
-    </item>
-    <item>
-      <title>IT Support Apprentice</title>
-      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000062793</link>
-      <guid isPermaLink="false">17fb7617a14bc5d7</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Organisation: B D R VOICE &amp; DATA SOLUTIONS LTD
-Location: CASPIAN HOUSE, TIMOTHYS BRIDGE ROAD, STRATFORD UPON AVON, CV37 9NR
-Type: apprenticeship
-Disciplines: Social Media and Marketing
-Pay: paid
-Apprenticeship level: 3
-Closing date: 2026-12-03
-
-Information communications technician (level 3) You’ll be the first point of contact for customers, learning how to diagnose, resolve, and escalate technical issues while delivering a professional and friendly service.</description>
-    </item>
-    <item>
-      <title>IT Support Apprentice</title>
-      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000062924</link>
-      <guid isPermaLink="false">95003010a3d11442</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Organisation: West Kent Housing Association
-Location: 101 London Road, Sevenoaks, Kent, TN13 1AX
-Type: apprenticeship
-Disciplines: Social Media and Marketing
-Pay: paid
-Apprenticeship level: 3
-Closing date: 2026-12-03
-
-Information communications technician (level 3) As a member of the Technology Support Team, you will proactively deliver Service Desk and support services that help West Kent provide excellent customer service, while developing practical experience in infrastructure, systems and modern ways of working.</description>
-    </item>
-    <item>
-      <title>Apprentice ICT Technician</title>
-      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000064708</link>
-      <guid isPermaLink="false">d09edc7d3f50b35c</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Organisation: The Bewdley School and Sixth Form Centre
-Location: Stourport Road, Bewdley, DY12 1BL
-Type: apprenticeship
-Disciplines: Social Media and Marketing
-Pay: paid
-Apprenticeship level: 3
-Closing date: 2026-12-04
-
-Information communications technician (level 3) Join The Bewdley School as an Apprentice ICT Technician and gain hands-on experience supporting staff and students with hardware, software, networks and IT systems while completing your Information Communications Technician Level 3 Apprenticeship.</description>
-    </item>
-    <item>
-      <title>ICT Support Apprentice - Leyton</title>
-      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000065407</link>
-      <guid isPermaLink="false">40dab0cc273a5bb2</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Organisation: INVOLVE SELECTION LIMITED
-Location: Unit Ob, East 10 Enterprise Park, Argall Way, London, E10 7DQ
-Type: apprenticeship
-Disciplines: Social Media and Marketing
-Pay: paid
-Apprenticeship level: 3
-Closing date: 2026-12-04
-
-Information communications technician (level 3) Our Leyton based client, a social enterprise that has been trading since 2001 that has a proven track record in providing high quality technical assistance and expertise to charities and small to medium sized businesses, is looking for a ICT / 1st Line apprentice. This opportunity presents a true pathway into the technology sector.</description>
-    </item>
-    <item>
-      <title>IT Support Technician Apprentice</title>
-      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000064486</link>
-      <guid isPermaLink="false">329da4462dd7fbf9</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Organisation: SUPERE LIMITED
-Location: 5 Brookside Industrial Units, Northwood Street, Stapleford, Nottingham, NG9 8HQ
-Type: apprenticeship
-Disciplines: Social Media and Marketing
-Pay: paid
-Apprenticeship level: 3
-Closing date: 2026-12-04
-
-Information communications technician (level 3) This is a great opportunity for someone who enjoys problem-solving, learning on the job, and working in a fast-paced, customer-focused environment, with the chance to develop and progress within a small, supportive team.</description>
-    </item>
-    <item>
-      <title>Content &amp; Communications Apprentice</title>
-      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000065855</link>
-      <guid isPermaLink="false">94b300e70ff9ba25</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Organisation: TURNBULL INFRASTRUCTURE &amp; UTILITIES LIMITED
-Location: Hinkley Point C, Stogursey, Bridgwater Somerset, TA5 1UF
-Type: apprenticeship
-Disciplines: Social Media and Marketing
-Pay: paid
-Apprenticeship level: 3
-Closing date: 2026-12-06
-
-Content creator (level 3) You will be working alongside our Communications &amp; Brand Lead, developing practical skills, supporting real projects and gaining valuable experience across a range of communications activities. This exciting opportunity offers hands-on experience in social media, photography, videography, internal communications, branding and marketing.</description>
-    </item>
-    <item>
-      <title>Information Communications Technician Apprentice</title>
-      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000062934</link>
-      <guid isPermaLink="false">636a1562a564a527</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Organisation: Gloucestershire Health and Care NHS Foundation Trust
-Location: Edward Jenner Court, 1010 Pioneer Avenue, Gloucester Business Park, Brockworth, Gloucester, GL3 4AW
-Type: apprenticeship
-Disciplines: Social Media and Marketing
-Pay: paid
-Apprenticeship level: 3
-Closing date: 2026-12-06
-
-Information communications technician (level 3) A fantastic new opportunity has arisen for a committed, organised person to complete an IT apprenticeship working as part of the IT and clinical systems team, providing a high-quality service, which is the first point of contact for all staff within Gloucestershire Health and Care NHS Foundation Trust.</description>
-    </item>
-    <item>
-      <title>IT Apprenticeship</title>
-      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000063010</link>
-      <guid isPermaLink="false">3d44b7026efdd1e4</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Organisation: TRINITY MANAGED SERVICES LTD
-Location: Rutland House, 4 Great Chesterford Court, Cambridge, CB10 1PF
-Type: apprenticeship
-Disciplines: Social Media and Marketing
-Pay: paid
-Apprenticeship level: 3
-Closing date: 2026-12-06
-
-Information communications technician (level 3) Baltic Apprenticeships are working in partnership with Trinity Managed services to recruit their next IT Apprentice. This apprenticeship offers an exciting opportunity for someone looking to begin a career in IT and gain valuable hands-on experience within a professional and technology-focused environment.</description>
+Information communications technician (level 3) This is an excellent opportunity for an aspiring IT professional to begin a career in the fast-growing technology sector. As an ICT Support Technician Apprentice, you'll gain hands-on experience supporting users, maintaining IT systems and developing technical skills.</description>
     </item>
     <item>
       <title>IT Cloud Support Apprentice</title>
@@ -486,6 +307,21 @@ Closing date: 2026-12-10
 Information communications technician (level 3) Your main responsibilities will be IT support, providing first-line support, logging and prioritising tickets, troubleshooting routine issues and escalating when needed and helping with staff onboarding and offboarding.</description>
     </item>
     <item>
+      <title>Apprentice ICT Technician</title>
+      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000064708</link>
+      <guid isPermaLink="false">d09edc7d3f50b35c</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: The Bewdley School and Sixth Form Centre
+Location: Stourport Road, Bewdley, DY12 1BL
+Type: apprenticeship
+Disciplines: Social Media and Marketing
+Pay: paid
+Apprenticeship level: 3
+Closing date: 2026-12-11
+
+Information communications technician (level 3) Join The Bewdley School as an Apprentice ICT Technician and gain hands-on experience supporting staff and students with hardware, software, networks and IT systems while completing your Information Communications Technician Level 3 Apprenticeship.</description>
+    </item>
+    <item>
       <title>IT Support Apprentice</title>
       <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000064900</link>
       <guid isPermaLink="false">006d8f089c67beb1</guid>
@@ -499,21 +335,6 @@ Apprenticeship level: 3
 Closing date: 2026-12-11
 
 Information communications technician (level 3) We are looking for a motivated apprentice with a willingness to learn and a methodical approach to problem solving to join our team at Adams Morey in Nursling. Working as part of the team, you will provide friendly and reliable first-line technical support to colleagues, including multi-site support for other company dealerships and offices.</description>
-    </item>
-    <item>
-      <title>Network Cable Installer Apprenticeship</title>
-      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000060173</link>
-      <guid isPermaLink="false">89f5947d5e77f690</guid>
-      <pubDate>Wed, 21 Oct 2026 00:00:00 +0100</pubDate>
-      <description>Organisation: ADVANCED COMMUNICATIONS (NORTHERN) LTD
-Location: Unit 69a, Scottow Enterprise Park, Badersfield, NR10 5JR
-Type: apprenticeship
-Disciplines: Social Media and Marketing
-Pay: paid
-Apprenticeship level: 3
-Closing date: 2026-12-11
-
-Network cable installer (level 3) VQ Solutions is seeking a dedicated individual to join the team at Advanced Communications based at their Southern office, as a Network Cable Installer. In this varied role, you will be responsible for installing, testing, and terminating fibre and copper networks.</description>
     </item>
     <item>
       <title>IT Support Apprentice</title>
@@ -591,21 +412,6 @@ Closing date: 2026-12-15
 Information communications technician (level 3) IT Support Apprentice required to join a small IT team, working directly with the IT Manager. Gain hands-on experience providing 1st and 2nd line support, user onboarding, Microsoft 365, Active Directory, networking and IT projects. Ideal for someone with a passion for technology and a desire to build a career in IT.</description>
     </item>
     <item>
-      <title>IT Service Desk Engineer Apprentice</title>
-      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000060240</link>
-      <guid isPermaLink="false">59dd951c8a1281fd</guid>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0100</pubDate>
-      <description>Organisation: SONA IT LTD
-Location: STANMORE BUSINESS AND INNOVATION CE, HOWARD RD, HA7 1BT
-Type: apprenticeship
-Disciplines: Social Media and Marketing
-Pay: paid
-Apprenticeship level: 3
-Closing date: 2026-12-15
-
-Information communications technician (level 3) You will join the 1st Line Support team and become the first point of contact for our clients. You will work through monitoring alerts, user requests and starters and leavers, following our documented processes, and escalate anything outside your remit to 2nd Line.</description>
-    </item>
-    <item>
       <title>IT Technician Apprentice</title>
       <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000064505</link>
       <guid isPermaLink="false">862f9aeac7750331</guid>
@@ -666,6 +472,36 @@ Closing date: 2026-12-16
 Information communications technician (level 3) Are looking to kick-start your career in IT? In this role you will be supporting the business strategically and operationally As a key member of the team, you will be dedicated to ensuring the long-term success of the business in collaboration with the management.</description>
     </item>
     <item>
+      <title>IT Apprentice</title>
+      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000062811</link>
+      <guid isPermaLink="false">c611e51d2d20faa0</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: CHS NETWORKS LTD
+Location: Unit 7, Hornet Business Estate, Quarry Hill Road, Borough Green, Sevenoaks, TN15 8QW
+Type: apprenticeship
+Disciplines: Social Media and Marketing
+Pay: paid
+Apprenticeship level: 3
+Closing date: 2026-12-17
+
+Information communications technician (level 3) CHS Networks are looking for a motivated and enthusiastic IT Support Apprentice to join their growing team. This is an exciting opportunity to build a career in IT while gaining hands-on experience and working towards a Level 3 Azure Cloud Support Specialist Apprenticeship.</description>
+    </item>
+    <item>
+      <title>IT Apprentice</title>
+      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000065663</link>
+      <guid isPermaLink="false">04866a12b1d19576</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: ECLIPSE IT SERVICES LTD
+Location: Mclintocks, Summer Lane, Barnsley, S70 2NZ
+Type: apprenticeship
+Disciplines: Social Media and Marketing
+Pay: paid
+Apprenticeship level: 3
+Closing date: 2026-12-17
+
+Information communications technician (level 3) As an apprentice, you’ll work at a busy Managed Service Provider and get practical experience. You’ll gain new skills and work alongside experienced staff.</description>
+    </item>
+    <item>
       <title>Apprentice EUC Technical Support Engineer</title>
       <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000065285</link>
       <guid isPermaLink="false">f7989ae57930b88b</guid>
@@ -679,21 +515,6 @@ Apprenticeship level: 3
 Closing date: 2026-12-18
 
 Information communications technician (level 3) As an Apprentice EUC Technical Support Engineer, you will join a specialist IT team, supporting a high-profile client by troubleshooting technical issues and assisting with day-to-day IT operations. You will gain hands-on experience, develop your technical and customer service skills, and work towards an industry-recognised qualification.</description>
-    </item>
-    <item>
-      <title>Help Desk Support Apprentice</title>
-      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000062898</link>
-      <guid isPermaLink="false">5589be3c61d6ab4b</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Organisation: SWEETHAVEN COMPUTERS LIMITED
-Location: Sweethaven House, Trehaven Parade, Woodhatch Road, Reigate, Surrey, RH2 7LL
-Type: apprenticeship
-Disciplines: Social Media and Marketing
-Pay: paid
-Apprenticeship level: 3
-Closing date: 2026-12-18
-
-Information communications technician (level 3) Provide day-to-day IT support so colleagues and customers can keep working without interruption.</description>
     </item>
     <item>
       <title>IT and Infrastructure Apprentice</title>
@@ -739,6 +560,21 @@ Apprenticeship level: 3
 Closing date: 2026-12-18
 
 Information communications technician (level 3) Dean Wilson is a well-established and respected legal practice. We are looking for a proactive and customer-focused IT Support Technician Apprentice to join our IT team, providing essential technical support to colleagues and helping to ensure the smooth day-to-day operation of our IT systems.</description>
+    </item>
+    <item>
+      <title>Content Creator Apprentice</title>
+      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000065372</link>
+      <guid isPermaLink="false">c3aa146dd0402882</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: ZEPPELIN TRADING CO LTD
+Location: 2-4 HIGH STREET, NORTHWOOD, HA6 1BN
+Type: apprenticeship
+Disciplines: Video and Film, Social Media and Marketing
+Pay: paid
+Apprenticeship level: 3
+Closing date: 2026-12-20
+
+Content creator (level 3) Create engaging photo, video and social media content while gaining a Level 3 Content Creator Apprenticeship. Develop skills in digital marketing, copywriting, e-commerce and content production with a growing truck parts business, with potential for a permanent role and future career progression.</description>
     </item>
     <item>
       <title>Content Creator Apprentice</title>
@@ -861,6 +697,21 @@ Closing date: 2026-12-28
 Information communications technician (level 3) As an IT Support Apprentice on our customer-facing support desk, you'll be a first point of contact for our customers' IT queries. You'll support customers remotely and at their sites while learning the full range of IT support work.</description>
     </item>
     <item>
+      <title>IT Support Engineer Apprentice</title>
+      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000066399</link>
+      <guid isPermaLink="false">2b6fb475ada5d821</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: PASSMAN UK LIMITED
+Location: 56 ALSTON DRIVE, BRADWELL ABBEY, MILTON KEYNES, MK13 9HB
+Type: apprenticeship
+Disciplines: Social Media and Marketing
+Pay: paid
+Apprenticeship level: 3
+Closing date: 2026-12-28
+
+Information communications technician (level 3) As an apprentice, you’ll work at a company and get hands-on experience. You’ll gain new skills and work alongside experienced staff.</description>
+    </item>
+    <item>
       <title>IT Technical Support Apprentice</title>
       <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000065569</link>
       <guid isPermaLink="false">a1edfe03610f66cb</guid>
@@ -919,6 +770,21 @@ Apprenticeship level: 3
 Closing date: 2026-12-30
 
 Information communications technician (level 3) The IT Helpdesk Support Advisor is responsible for providing first and second-line technical support to internal users.The role involves supporting Microsoft 365 cloud services, end-user devices, business applications, and IT infrastructure, ensuring users remain productive with minimal disruption.</description>
+    </item>
+    <item>
+      <title>IT Support Apprentice</title>
+      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000066670</link>
+      <guid isPermaLink="false">62a8422989f8d1e1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: DATASYSTEMS (MIDLANDS) LIMITED
+Location: 16 ALBANY DRIVE, CANNOCK, WS12 2GQ
+Type: apprenticeship
+Disciplines: Social Media and Marketing
+Pay: paid
+Apprenticeship level: 3
+Closing date: 2026-12-30
+
+Information communications technician (level 3) Datasystems are keen to recruit a pro-active IT Support Apprentice with a mature attitude towards their work.</description>
     </item>
     <item>
       <title>IT Technician Apprentice</title>
@@ -981,6 +847,21 @@ Closing date: 2026-12-31
 IT solutions technician (level 3) We’re seeking an enthusiastic and motivated IT Solutions Apprentice to join our Digital Team. This role is a fantastic opportunity to gain hands-on experience in IT support, network management, and audio/visual services while working towards a recognised qualification.</description>
     </item>
     <item>
+      <title>IT Support Apprentice</title>
+      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000067054</link>
+      <guid isPermaLink="false">6e4dd1cf2e11e8aa</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: GESTAMP TALLENT LIMITED
+Location: 4 Four Ashes Park, Four Ashes, Standeford, Wolverhampton, WV10 7FH
+Type: apprenticeship
+Disciplines: Social Media and Marketing
+Pay: paid
+Apprenticeship level: 3
+Closing date: 2026-12-31
+
+Information communications technician (level 3) The successful candidate will gain practical experience supporting both office and manufacturing environments, developing technical, problem-solving and customer service skills whilst working towards a formal IT qualification.</description>
+    </item>
+    <item>
       <title>Level 3 ICT Apprenticeship</title>
       <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000066793</link>
       <guid isPermaLink="false">706d7978b6b55508</guid>
@@ -1026,19 +907,34 @@ Closing date: 2027-01-01
 Information communications technician (level 3) You'll join the helpdesk as the friendly first voice our clients hear. You'll answer calls and emails, log and fix everyday IT problems, and pass trickier issues to our 2nd Line engineers. Along the way you'll learn Microsoft 365 and cloud technology from experienced engineers, and earn a nationally recognised qualification.</description>
     </item>
     <item>
-      <title>IT Support Apprentice</title>
-      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000065040</link>
-      <guid isPermaLink="false">5fd8cf6caa802a06</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Organisation: Techies
-Location: 318-320 Bedford Heights, BEDFORD, Bedfordshire, MK41 7PH
+      <title>IT SUPPORT APPRENTICE</title>
+      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000066905</link>
+      <guid isPermaLink="false">4fd190ff8bb7b8f1</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: Haringey Sixth Form College
+Location: White Hart Lane, London, N17 8HR
 Type: apprenticeship
 Disciplines: Social Media and Marketing
 Pay: paid
 Apprenticeship level: 3
-Closing date: 2027-01-01
+Closing date: 2027-01-02
 
-Information communications technician (level 3) To join the Techies Ltd team as an enthusiastic IT Support Apprentice, learning to support customers and gaining hands-on experience with various IT systems.</description>
+Information communications technician (level 3) The apprentice will provide technical support to staff and students, maintain systems and equipment, and develop the knowledge, skills and behaviors required by the ICT Technician apprenticeship standard.</description>
+    </item>
+    <item>
+      <title>1st Line Support Engineer Apprentice</title>
+      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000066935</link>
+      <guid isPermaLink="false">9dc60fca777c082d</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: City of Portsmouth College
+Location: Tudor Crescent, Cosham, Portsmouth, Hampshire, PO6 2SA
+Type: apprenticeship
+Disciplines: Social Media and Marketing
+Pay: paid
+Apprenticeship level: 3
+Closing date: 2027-01-04
+
+Information communications technician (level 3) An exciting opportunity has arisen for a dedicated and enthusiastic individual to join our IT Team. This role offers hands-on experience in a busy and dynamic college environment, where you will deliver high-quality customer support by troubleshooting IT issues, assisting staff and students, and supporting the wider IT Team.</description>
     </item>
     <item>
       <title>IT Apprentice</title>
@@ -1071,6 +967,21 @@ Closing date: 2027-01-04
 Information communications technician (level 3) This is an exciting opportunity to begin your career in IT within a supportive educational environment. Working alongside experienced IT professionals, you will gain hands-on experience, develop valuable technical skills and work towards a recognised IT qualification, while making a real difference.</description>
     </item>
     <item>
+      <title>Social Media &amp; Content Creation Apprentice</title>
+      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000067362</link>
+      <guid isPermaLink="false">9cd9df70f7185ccd</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: KEYS BUSINESS SERVICES LIMITED
+Location: 2 Strawberry Fields, Chorley, PR7 1PQ
+Type: apprenticeship
+Disciplines: Social Media and Marketing
+Pay: paid
+Apprenticeship level: 3
+Closing date: 2027-01-04
+
+Content creator (level 3) Are you creative, curious and passionate about social media? Would you love to turn your ideas into engaging content, capture real stories and help build a growing brand? At Keys Training®, we are a growing team looking for a Social Media &amp; Content Creation Apprentice to help document our journey as we expand into exciting new areas.</description>
+    </item>
+    <item>
       <title>ICT Apprentice</title>
       <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000065909</link>
       <guid isPermaLink="false">600ddbc5d566bc5c</guid>
@@ -1084,6 +995,36 @@ Apprenticeship level: 3
 Closing date: 2027-01-05
 
 Information communications technician (level 3) This is an exciting opportunity to begin your career in ICT. You will provide helpdesk and administrative support across the firm, developing your technical skills, gaining hands-on experience and learning how ICT supports the day-to-day running of a legal practice.</description>
+    </item>
+    <item>
+      <title>Apprentice IT Support Technician</title>
+      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000067343</link>
+      <guid isPermaLink="false">236d3e671500d2f0</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: COMPLETE I T SYSTEMS LTD
+Location: UNIT 1 THE COURT YARD, MIDPOINT, THORNBURY, BRADFORD, BD3 7AY
+Type: apprenticeship
+Disciplines: Social Media and Marketing
+Pay: paid
+Apprenticeship level: 3
+Closing date: 2027-01-07
+
+Information communications technician (level 3) We are currently recruiting for a dynamic and ambitious individual, hungry to become successful in a technical environment. This is an amazing opportunity to join the most dynamic team of its kind in Bradford.</description>
+    </item>
+    <item>
+      <title>IT SUPPORT APPRENTICE</title>
+      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000067376</link>
+      <guid isPermaLink="false">be4b0fab0b791c44</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: 5 STAR CASES LIMITED
+Location: BROAD END INDUSTRIAL ESTATE, BROAD END ROAD, WALSOKEN WISBECH, CAMBS, PE14 7BQ
+Type: apprenticeship
+Disciplines: Social Media and Marketing
+Pay: paid
+Apprenticeship level: 3
+Closing date: 2027-01-07
+
+Information communications technician (level 3) Working alongside our experienced IT Manager, you will gain hands-on experience supporting business systems, users, hardware, software and network infrastructure whilst completing a Level 3 Information Communication Technician Apprenticeship.</description>
     </item>
     <item>
       <title>Helpdesk Administrator Apprentice</title>
@@ -1116,6 +1057,21 @@ Closing date: 2027-01-15
 Information communications technician (level 3) We are looking for a motivated IT Apprentice to join our team, providing first-line technical support, troubleshooting IT issues and helping maintain systems while gaining valuable hands-on experience and an industry-recognised qualification.</description>
     </item>
     <item>
+      <title>IT Support Apprentice</title>
+      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000066923</link>
+      <guid isPermaLink="false">40c4ef350ee7bce0</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: PAGEMARK SOLUTIONS LTD
+Location: North Baileygate, Pontefract, WF8 1ES
+Type: apprenticeship
+Disciplines: Social Media and Marketing
+Pay: paid
+Apprenticeship level: 3
+Closing date: 2027-01-15
+
+Information communications technician (level 3) You’ll work alongside our IT support team, helping clients with everyday technical problems while working towards the Level 3 Information Communication Technician apprenticeship with Velocity Academy, following the IT Support pathway.</description>
+    </item>
+    <item>
       <title>Live Event Technician Apprenticeship</title>
       <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000066396</link>
       <guid isPermaLink="false">6a930e96553e246a</guid>
@@ -1128,6 +1084,21 @@ Apprenticeship level: 3
 Closing date: 2027-01-20
 
 Creative industries production technician (level 3) This is a hands-on role working across a wide range of live events including corporate productions, broadcasts, and live experiences. You’ll gain hands-on experience working on a wide range of events including corporate productions, brand activations, and live experiences across the UK and beyond.</description>
+    </item>
+    <item>
+      <title>Content Creator Apprenticeship</title>
+      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000067604</link>
+      <guid isPermaLink="false">b323c3fa2e9dbc45</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: ATTIK CITY COUNTRY COAST LTD
+Location: UNIT 7-9 THE CUT, NEW CUT, HALESWORTH, IP19 8BY
+Type: apprenticeship
+Disciplines: Social Media and Marketing
+Pay: paid
+Apprenticeship level: 3
+Closing date: 2027-01-30
+
+Content creator (level 3) Attik is not your average estate agency. We’re a creative, design-led property brand known for doing things differently, bold marketing, standout presentation and a fresh approach to selling homes across Norfolk and Suffolk.</description>
     </item>
     <item>
       <title>Information Communication Technician Apprentice</title>
@@ -1143,6 +1114,21 @@ Apprenticeship level: 3
 Closing date: 2027-02-19
 
 Information communications technician (level 3) MC Apprenticeships are currently recruiting on behalf of Cleveland Cable Company for a hardworking, reliable apprentice to join their busy team as a level 3 Information Communication Technician Apprentice.</description>
+    </item>
+    <item>
+      <title>IT Apprenticeship</title>
+      <link>https://www.findapprenticeship.service.gov.uk/apprenticeship/reference/2000067425</link>
+      <guid isPermaLink="false">dbcb7975b48c20a1</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Organisation: CAMBRIDGE MERIDIAN ACADEMIES TRUST
+Location: Odell Road, Sharnbrook, Bedford, MK44 1JL
+Type: apprenticeship
+Disciplines: Social Media and Marketing
+Pay: paid
+Apprenticeship level: 3
+Closing date: 2027-12-14
+
+Information communications technician (level 3) Are you passionate about technology and eager to embark on an exciting journey in IT support? Join a dynamic educational trust renowned for its commitment to innovation, excellence, and investing in its people. Our client is looking for a dedicated IT Support Apprentice to become part of their supportive and forward-thinking team.</description>
     </item>
     <item>
       <title>The Royal Navy - Comms Info Specialist ICT Digital Comms Tech Apprentice</title>
